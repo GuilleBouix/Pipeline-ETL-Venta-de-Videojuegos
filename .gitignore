@@ -1,0 +1,25 @@
+# Python
+*.pyc
+*.pyo
+__pycache__/
+
+# Entorno virtual
+.venv/
+
+# Archivos creados por el sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de logs
+*.log
+logs/
+
+# Archivos de desarrollo o herramientas específicas
+.idea/
+.vscode/
+*.code-workspace
+
+# Archivos de compilación
+dist/
+build/
+*.egg-info/
